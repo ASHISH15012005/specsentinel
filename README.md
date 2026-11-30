@@ -244,3 +244,14 @@ Do not commit `.env` or API keys. The included `.gitignore` excludes local secre
 ## License
 
 MIT. See `LICENSE`.
+
+
+## Application Demo
+
+Tested locally using Python 3.11.9.
+
+The sample API comparison detected three contract
+changes and retrieved five potentially affected
+consumer services.
+
+![SpecSentinel Analysis](screenshots/analysis-result.png)
