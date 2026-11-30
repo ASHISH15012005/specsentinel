@@ -124,7 +124,7 @@ The evaluator checks whether the report references known consumers and calculate
 ### Local setup
 
 ```bash
-git clone https://github.com/<your-username>/specsentinel.git
+git clone https://github.com/ASHISH15012005/specsentinel.git
 cd specsentinel
 
 python -m venv .venv
@@ -150,7 +150,7 @@ Without a key, SpecSentinel still performs contract analysis and uses TF-IDF ret
 ### Start the API
 
 ```bash
-uvicorn app.main:app --reload
+uvicorn app.main:app --reload --env-file .env
 ```
 
 Open `http://localhost:8000/docs` for the interactive API documentation.
