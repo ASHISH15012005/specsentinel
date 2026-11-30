@@ -24,7 +24,7 @@ if st.button("Analyze API changes", type="primary", disabled=not (old_file and n
                     "old_spec": (old_file.name, old_file.getvalue(), old_file.type or "text/plain"),
                     "new_spec": (new_file.name, new_file.getvalue(), new_file.type or "text/plain")
                 },
-                timeout=120
+                timeout=600
             )
             response.raise_for_status()
             result = response.json()
