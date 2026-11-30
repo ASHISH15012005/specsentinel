@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: Customer API
+  version: 1.0.0
+paths:
+  /customers/{customer_id}:
+    get:
+      operationId: getCustomer
+      summary: Retrieve a customer profile
+      parameters:
+        - name: customer_id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Customer profile
+        "404":
+          description: Customer not found
+  /customers:
+    get:
+      operationId: listCustomers
+      summary: List customers
+      parameters:
+        - name: region
+          in: query
+          required: false
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Customer list
+  /orders:
+    post:
+      operationId: createOrder
+      summary: Create an order
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                customer_id:
+                  type: string
+                amount:
+                  type: number
+      responses:
+        "201":
+          description: Order created
+components:
+  schemas:
+    Customer:
+      type: object
+      properties:
+        id:
+          type: string
+        loyalty_points:
+          type: integer
+        email:
+          type: string
+      required: [id, email]

@@ -1,0 +1,50 @@
+openapi: 3.0.3
+info:
+  title: Customer API
+  version: 2.0.0
+paths:
+  /customers:
+    get:
+      operationId: listCustomers
+      summary: List customers by region
+      parameters:
+        - name: region
+          in: query
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Customer list
+  /orders:
+    post:
+      operationId: createOrder
+      summary: Create an order
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                customer_id:
+                  type: string
+                amount:
+                  type: number
+      responses:
+        "201":
+          description: Order created
+components:
+  schemas:
+    Customer:
+      type: object
+      properties:
+        id:
+          type: string
+        loyalty_points:
+          type: string
+        email:
+          type: string
+        tier:
+          type: string
+      required: [id, email, tier]

@@ -126,7 +126,7 @@ The evaluator checks whether the report references known consumers and calculate
 ### Local setup
 
 ```bash
-git clone https://github.com/ASHISH15012005/specsentinel.git
+git clone https://github.com/<your-username>/specsentinel.git
 cd specsentinel
 
 python -m venv .venv

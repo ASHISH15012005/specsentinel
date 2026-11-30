@@ -1,0 +1,47 @@
+[
+  {
+    "service": "checkout-orchestrator",
+    "owner_team": "Commerce Platform",
+    "description": "Coordinates checkout and order placement. Reads customer profile data before confirming an order.",
+    "used_endpoints": [
+      "GET /customers/{customer_id}",
+      "POST /orders"
+    ]
+  },
+  {
+    "service": "customer-insights",
+    "owner_team": "Data Products",
+    "description": "Builds customer analytics from profile and account information.",
+    "used_endpoints": [
+      "GET /customers/{customer_id}",
+      "GET /customers"
+    ]
+  },
+  {
+    "service": "support-console",
+    "owner_team": "Customer Experience",
+    "description": "Allows support agents to view customer details and account status.",
+    "used_endpoints": [
+      "GET /customers/{customer_id}",
+      "GET /accounts/{account_id}"
+    ]
+  },
+  {
+    "service": "regional-pricing",
+    "owner_team": "Revenue Engineering",
+    "description": "Calculates region-aware prices and retrieves regional customer settings.",
+    "used_endpoints": [
+      "GET /customers",
+      "GET /pricing"
+    ]
+  },
+  {
+    "service": "order-history",
+    "owner_team": "Commerce Platform",
+    "description": "Displays order history and customer-facing order details.",
+    "used_endpoints": [
+      "GET /orders",
+      "GET /customers/{customer_id}"
+    ]
+  }
+]
