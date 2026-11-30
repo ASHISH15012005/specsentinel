@@ -1,11 +1,9 @@
 # SpecSentinel
-### AI-powered API contract intelligence & change-risk analysis
+### AI powered API contract intelligence & change risk analysis
 
-SpecSentinel compares two OpenAPI specifications, detects contract-breaking changes, retrieves potentially affected API consumers, and produces an evidence-grounded migration assessment with an LLM.
+SpecSentinel compares two OpenAPI specifications, detects contract breaking changes, retrieves potentially affected API consumers, and produces an evidence grounded migration assessment with an LLM.
 
-It is designed as an AI engineering portfolio project: it combines deterministic software analysis with retrieval-augmented generation (RAG), structured LLM output, and lightweight evaluation.
-
-> **Important:** The repository is a portfolio implementation. Risk scores are heuristic signals, not guarantees. Always review API changes with the owning engineering team.
+It is designed as an AI engineering portfolio project: it combines deterministic software analysis with retrieval augmented generation (RAG), structured LLM output, and lightweight evaluation.
 
 ## Why this project?
 
